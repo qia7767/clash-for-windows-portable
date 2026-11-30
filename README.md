@@ -27,3 +27,10 @@ Linux 的系统服务及系统网络设置仍由操作系统管理。请勿把�
 ```
 
 本项目是历史版本的第三方重新打包；上游已停止维护。Windows 发布包尚未完成实际启动验证，Linux 修改版已在 Arch Linux 上启动并测试代理连接。
+
+
+## Linux 多语言预览版
+
+[下载中日英多语言预览版](https://github.com/qia7767/clash-for-windows-portable/releases/tag/v0.20.39-linux-multilingual-preview)。在窗口右下角切换 English、简体中文或日本語。常用菜单和设置已翻译，部分文字仍为英文；目前仅做语言切换自动测试，尚未完成完整桌面运行测试。
+
+SHA-256: `86dc288658e047471f96ad07c23e782dd8838ee2deda658bc14d666f4b51525b`
