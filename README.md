@@ -4,7 +4,7 @@
 
 ## 下载
 
-从 [Releases](../../releases) 选择：
+从 [Releases](https://github.com/qia7767/clash-for-windows-portable/releases/tag/v0.20.39-portable) 选择：
 
 - **Windows x64 便携版**：解压后运行 `Clash for Windows.exe`。
 - **Linux x64 便携版**：解压后运行 `cfw`。
@@ -21,3 +21,11 @@
 本仓库仅包含网页管理器的源代码；桌面便携版和 Clash 内核为历史二进制重新打包。系统代理、服务、驱动和开机启动设置不会随便携目录迁移。历史上游版本已停止维护。
 
 Linux 桌面版曾在 Arch Linux 上启动并测试代理；Windows 桌面包尚未完成完整启动验证。Linux 网页管理器在 Arch Linux 上测试过内核、订阅、策略和代理。旧的 Linux 中日英界面预览版仍保留在历史预发布中。
+
+## SHA-256
+
+```text
+5516e4bed51c784d0f4a6ee55dcf43f2738e52390b4df7a06acf074e68e4a377  Clash-0.20.39-portable-Windows-x64.7z
+522b6cca367cc6683f69d31e9e4dfe5492058beb82186607dd63ed82f62628e3  Clash-0.20.39-portable-Linux-x64.tar.gz
+5f9222015b82124bfb112d47bb696f920678c7958caec94d5f56f8e7f493dba6  clash-web-manager-linux.tar.gz
+```
