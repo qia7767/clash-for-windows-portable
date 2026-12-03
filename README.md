@@ -4,7 +4,7 @@
 
 ## 下载
 
-从 [Releases](https://github.com/qia7767/clash-for-windows-portable/releases/tag/v0.20.39-portable) 选择：
+从 [Releases](https://github.com/qia7767/clash-portable-manager/releases/tag/v0.20.39-portable) 选择：
 
 - **Windows x64 便携版**：解压后运行 `Clash for Windows.exe`。
 - **Linux x64 便携版**：解压后运行 `cfw`。
